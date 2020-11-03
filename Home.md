@@ -15,14 +15,14 @@ El dataset contiene datos que hemos considerado relevantes sobre los portátiles
 
 ## Contenido dataset:
 * Product: donde se especifica el nombre del producto y todas sus características:
-      * Marca: la marca del producto.
-      * Procesador: marca y generación del procesador.
-      * RAM: RAM con la que cuenta el producto.
-      * Disco duro: capacidad y tipo de disco duro.
-      * Tamaño: tamaño del portátil en pulgadas.
-- Price: precio del producto en euros.
-- Availability: cuándo se puede recibir el producto.
-- Number_of_opinions: opiniones totales que ha recibido el producto.
+ *  Marca: la marca del producto.
+ *  Procesador: marca y generación del procesador.
+ *  RAM: RAM con la que cuenta el producto.
+ *  Disco duro: capacidad y tipo de disco duro.
+ *  Tamaño: tamaño del portátil en pulgadas.
+* Price: precio del producto en euros.
+* Availability: cuándo se puede recibir el producto.
+* Number_of_opinions: opiniones totales que ha recibido el producto.
 
 En cuando a la información contenida en Product, se procedería después a una limpieza de datos para dividir las diferentes características.
 
