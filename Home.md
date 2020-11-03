@@ -14,12 +14,12 @@ El dataset contiene datos que hemos considerado relevantes sobre los portátiles
 ![](https://api.time.com/wp-content/uploads/2017/05/laptops.jpg?quality=85)
 
 ## Contenido dataset:
-- Product: donde se especifica el nombre del producto y todas sus características:
- * Marca: la marca del producto.
- * Procesador: marca y generación del procesador.
- * RAM: RAM con la que cuenta el producto.
- * Disco duro: capacidad y tipo de disco duro.
- * Tamaño: tamaño del portátil en pulgadas.
+* Product: donde se especifica el nombre del producto y todas sus características:
+      * Marca: la marca del producto.
+      * Procesador: marca y generación del procesador.
+      * RAM: RAM con la que cuenta el producto.
+      * Disco duro: capacidad y tipo de disco duro.
+      * Tamaño: tamaño del portátil en pulgadas.
 - Price: precio del producto en euros.
 - Availability: cuándo se puede recibir el producto.
 - Number_of_opinions: opiniones totales que ha recibido el producto.
