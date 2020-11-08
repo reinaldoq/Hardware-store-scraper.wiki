@@ -47,4 +47,4 @@ En definitiva, buscamos una licencia que permita a otros usuarios sacarle partid
 El código se encuentra publicado en el repositorio de [GitHub](https://github.com/reinaldoq/Hardware-store-scraper/blob/main/scraper.py)
 
 ## Archivo CSV
-Se ha subido el archivo .csv que contiene la base de datos a [Zenodo](
+Se ha subido el archivo .csv que contiene la base de datos a [Zenodo](https://zenodo.org/record/4263182)
