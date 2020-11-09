@@ -1,0 +1,1 @@
+Práctica 1 de la asignatura Tipología y Ciclo de vida de los datos del Máster Ciencia de Datos de la Universidad Oberta de Catalunya.
